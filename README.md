@@ -1,16 +1,53 @@
-## Hi there 👋
+# Hi 👋, I'm Firdaush Khan
 
-<!--
-**Firdaushkhan/Firdaushkhan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🚀 Full-Stack MERN Developer | AI Integration | Power BI | Data Analyst
 
-Here are some ideas to get you started:
+I am a passionate Full-Stack Developer from India who enjoys building modern web applications, AI-powered solutions, and interactive dashboards. I love solving real-world business problems using technology and continuously learning new tools.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 💼 What I Do
+
+- 🌐 Build Full-Stack MERN Applications
+- 🤖 Integrate AI into Web Applications
+- 📊 Create Power BI & Excel Dashboards
+- 🔌 Develop REST APIs
+- 🗄️ Design MongoDB & PostgreSQL Databases
+- 🛠️ Fix Bugs and Improve Existing Applications
+---
+
+## 🛠️ Tech Stack
+
+### Programming Languages
+- Java
+- JavaScript
+- TypeScript
+
+### Frontend
+- React.js
+- HTML5
+- CSS3
+- Tailwind CSS
+
+### Backend
+- Node.js
+- Express.js
+
+### Database
+- MongoDB
+- PostgreSQL
+- MySQL
+
+### AI & Data
+- ChatGPT
+- Gemini AI
+- Power BI
+- Microsoft Excel
+- Data Analysis
+
+### Tools
+- Git
+- GitHub
+- VS Code
+- Postman
+- Figma
